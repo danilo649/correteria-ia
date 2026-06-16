@@ -1,0 +1,298 @@
+/* ===== COMPONENTES GLOBAIS ===== */
+
+/* -------- Botões -------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+}
+
+.btn-sm {
+  padding: 10px 20px;
+  font-size: 0.875rem;
+}
+
+.btn-md {
+  padding: 14px 28px;
+  font-size: 0.9375rem;
+}
+
+.btn-lg {
+  padding: 16px 32px;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-cyan) 100%);
+  color: var(--color-white);
+  box-shadow: 0 4px 16px rgba(47, 128, 255, 0.35);
+}
+
+.btn-primary:hover {
+  box-shadow: 0 6px 24px rgba(47, 128, 255, 0.5);
+  color: var(--color-white);
+}
+
+.btn-secondary {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-soft);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn-tech {
+  background: linear-gradient(135deg, var(--color-purple) 0%, var(--color-primary) 100%);
+  color: var(--color-white);
+  box-shadow: 0 4px 16px rgba(123, 97, 255, 0.35);
+}
+
+.btn-tech:hover {
+  box-shadow: 0 6px 24px rgba(123, 97, 255, 0.5);
+  color: var(--color-white);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-white);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-outline:hover {
+  border-color: var(--color-white);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-text);
+}
+
+.btn-ghost:hover {
+  background: var(--color-soft);
+}
+
+/* -------- Cards -------- */
+.card {
+  padding: 28px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-soft);
+  transition: all var(--transition-normal);
+}
+
+.card-light {
+  background: var(--color-surface);
+  border: 1px solid var(--color-soft);
+}
+
+.card-dark {
+  background: var(--color-dark-2);
+  border: 1px solid var(--color-dark-3);
+  color: var(--color-white);
+}
+
+.card-agent {
+  background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-dark-2) 100%);
+  border: 1px solid rgba(47, 128, 255, 0.2);
+  color: var(--color-white);
+}
+
+.card-stat {
+  text-align: center;
+  background: var(--color-surface);
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-cyan) 100%);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.card-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* -------- Section Header -------- */
+.section-header {
+  margin-bottom: 56px;
+  text-align: center;
+}
+
+.section-header-left {
+  text-align: left;
+}
+
+.section-tag {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 50px;
+  background: rgba(47, 128, 255, 0.1);
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.section-tag-light {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--color-cyan);
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.15;
+}
+
+.section-subtitle {
+  font-size: 1.125rem;
+  color: var(--color-muted);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.section-subtitle-light {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* -------- Stat Card -------- */
+.stat-card {
+  padding: 32px;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  border: 1px solid var(--color-soft);
+}
+
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-cyan) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.stat-description {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+/* -------- Feature Card -------- */
+.feature-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(233, 238, 245, 0.8);
+  transition: all var(--transition-fast);
+}
+
+.feature-card:hover {
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.feature-card-dark {
+  background: rgba(22, 33, 51, 0.6);
+  border-color: rgba(47, 128, 255, 0.15);
+  color: var(--color-white);
+}
+
+.feature-card-dark:hover {
+  background: rgba(22, 33, 51, 0.9);
+  border-color: rgba(47, 128, 255, 0.3);
+}
+
+.feature-icon {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-cyan) 100%);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: inherit;
+}
+
+/* -------- WhatsApp Button -------- */
+.whatsapp-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  transition: all var(--transition-normal);
+}
+
+.whatsapp-button-primary {
+  background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+  color: var(--color-white);
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.35);
+}
+
+.whatsapp-button-primary:hover {
+  box-shadow: 0 6px 24px rgba(37, 211, 102, 0.5);
+}
+
+.whatsapp-button-floating {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100;
+  padding: 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+  color: var(--color-white);
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp-button-floating:hover {
+  box-shadow: 0 6px 28px rgba(37, 211, 102, 0.55);
+}

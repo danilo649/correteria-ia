@@ -1,0 +1,43 @@
+:root {
+  /* Cores de fundo */
+  --color-bg: #f7f9fc;
+  --color-surface: #ffffff;
+  --color-soft: #e9eef5;
+
+  /* Cores escuras */
+  --color-dark: #0a1628;
+  --color-dark-2: #162133;
+  --color-dark-3: #1e2d42;
+
+  /* Cores de destaque */
+  --color-primary: #2f80ff;
+  --color-cyan: #19c2ff;
+  --color-purple: #7b61ff;
+  --color-success: #22c55e;
+
+  /* Texto */
+  --color-text: #101722;
+  --color-muted: #5f6b7a;
+  --color-white: #ffffff;
+
+  /* Fontes */
+  --font-heading: "Sora", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Bordas */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+
+  /* Sombras */
+  --shadow-soft: 0 18px 50px rgba(16, 23, 34, 0.08);
+  --shadow-tech: 0 20px 80px rgba(47, 128, 255, 0.2);
+  --shadow-card: 0 8px 32px rgba(10, 22, 40, 0.12);
+
+  /* Container */
+  --container: 1200px;
+
+  /* Transições */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
